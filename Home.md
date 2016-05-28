@@ -236,3 +236,42 @@ copiar cadastrar_livro e salvar como listar_livros e salvar
 
 abrir uma nova tela na navegação em branco
 
+Alterar Livro = fazer um arquivo novo em View
+
+(ver fotos)
+
+...
+
+função linha45 
+def listar_livros():
+#livros = db(db.;livros..id > 0) .select()
+livros = SQLFORM.grid(db.livros)
+return locals()
+
+ir em Listar_livros.html
+escrever entre as div apos apagar o que está lá...
+{{=livros}}
+
+lá no início em default.py colocar abaixo de response.flash = T('Cadastrar Livros')
+form = crud.create(db.livros)
+
+entrar em db.py, linha 83, e acrescentar , Crud, apos PluginManeger
+
+na linha 89 = crud = CRud()
+
+ir em SQLFORM, na web, captitulo 7, crtl F = Crud
+
+db.py e colar o que faltou
+
+desativar comentário #return locals () retirando a hashtag
+
+linha 37 
+form = crud.update(db.livros, id_livros)
+
+colocar no navegador
+mateteca/default/alterar_livro/1
+
+
+
+
+
