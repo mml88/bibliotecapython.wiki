@@ -272,6 +272,26 @@ colocar no navegador
 mateteca/default/alterar_livro/1
 
 
+dar um commit para subir para github
 
+git add views
+gist star
+git add models/
+git add controlers/
+git startus
 
+nunca por a languages no git, para não ser rastreada, 
+
+fazer o comit
+git commit -m"IMlementação de crud"
+
+git push
+git push origin master
+susuario 
+senha
+*****
+
+e assim sobe para o repositório
+
+git - relsi
 
