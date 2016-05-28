@@ -87,4 +87,101 @@ exposes:
 
 (Atualizar a página, que nao pode dar erro)
 
+atom.io
+
+abrir a pasta models e arquivo db.py
+
+é um arquivo de banco 
+
+retirar... e escrever no lugar: mateteca/appadmin
+
+enter
+
+auth-user (abrir)
+
+adicionar novo registro
+
+me registrar
+
+dar um "submit"
+
+tem que dar uma mensagem à esquerda: "novo registro criado"
+
+abrir default de controller novamente e escrever na linha 11... @auth.requires_login()
+def index():
+
+atualizar a página da aplicação (deletartudo após: meteteca na barra de navegação)
+
+abaixo de def index():
+def user():
+defaut/user/logout
+Access Control (ler tudoooo!!!)
+
+registricions on registration: busca o código!
+em db.py (model)(colar a linha: actions disabled.append('register') dentro de db.py, na linha 111)
+atualizar e verificar o 104 NOT FOUND NA TELA!
+
+Apagar default na navegação e escrever user/profile com ele logado
+
+e dar enter
+
+voltar em default.py e criar uma função na linha 16 
+def cadastrar_livro():
+   response.flash = T("Cadastrar Livro")
+   return locals()
+
+atualizar o caminha na navegação...: cadastrar_livro
+
+entrar em index e salvar como: cadastrar_livro.html
+
+@auth.requires_membership("admin") (<!-- exlcuir isso: group_id, user_id, role) -->
+(ir na documentação, em ACCESS CONTROL E EM COMBINIG REQUIREMENTS)
+def index():
+
+def cadastrar_livro():
+   response.flash = T("Cadastrar Livro")
+
+entrar em appadmin na tabela auth.group ... admin e escrever! papel: admin e descrição oque quiser
+
+appadmin (para colocar o usuário no grupo)
+
+auth_membership e cadastrar o usuário
+
+abrir model, db.py, copiar a linha 116 na linha 145
+
+mudar o nome de 'mytable' para "db.define_table('livros', (enter)
+                             Field('titulo', 'string'),
+                             Field('isbn', 'string'),
+                             Field('descricao', 'text'),
+                             Field('ano_pub', 'datetime'),
+                             Field('ed', 'string')
+                             Field('capa', 'upload'),
+                             auth.signature
+                          )
+
+a diferença do texto e da string é o tamanho e a memória!
+
+salvar tudo! e atualizar a publicação.
+
+entrar em appadmin
+
+voltar em defaut.py... função def cadastar_livro e escrever, abaixo de response.flash:
+form=SQLFORM(db.livros)
+
+abrir cadastar_livro.html
+e colocar a formula: {{=form}}
+
+abrir o pdf... e digitar: SQLFORM
+
+MODIFI Controller: copiar função:
+
+abaixo do form = sqlform
+cuidar a identação...
+if
+else
+else
+tem que estar identado com "form"
+no if mudar = 'Registro Cadastrado com Sucesso'
+ou else = 'Houve um Erro: '+str(form.errors)
+ou else = 'Deu merda'
 
