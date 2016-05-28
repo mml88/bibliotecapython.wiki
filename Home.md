@@ -185,3 +185,54 @@ no if mudar = 'Registro Cadastrado com Sucesso'
 ou else = 'Houve um Erro: '+str(form.errors)
 ou else = 'Deu merda'
 
+abrir index.html
+<ul>
+<li>
+<a href="{{=URL(c='default', f='cadastrar_livro')}}">Cadastrar Livro</a>
+</li>
+
+<li>
+<a href="{{=URL(c='default', f='alterar_livro')}}"">ALterar Livro</a>
+</li>
+
+<li>
+<a href="{{=URL(c='default', f='listar_livros')}}"">Listar Livros</a>
+</li>
+
+</ul>
+
+em default.py, linha 29... auth.requires_membership
+def alterar_livro():
+copiar a anterior!!!
+
+em SQLFORM
+COPIAR = SQLFORM(table, record=None,
+                 deletable=True...
+
+colocar abaixo de response.flash - t(alterar livro)
+
+id_livro = ''
+
+form =sqlform(db.livros, record=id_livro, deletable=true)
+
+em index.html excluir "alterar livro" que é uma <li>
+
+na default.py
+
+linha 45, depois de auth.requires_membership("admin")
+
+antes de def user():
+
+escrever: def listar_livros():
+livros = db(db.livros.id > 0 ).select()
+
+salvar
+
+return locals()
+
+salvar
+
+copiar cadastrar_livro e salvar como listar_livros e salvar
+
+abrir uma nova tela na navegação em branco
+
