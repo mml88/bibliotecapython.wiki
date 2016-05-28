@@ -77,4 +77,14 @@ exposes:
 
 (excl 66 até a 73)
 
-()
+(excl 67 = {block footer})
+
+(excl na 62 a class e estrver: "row")
+
+(excl na linha 76)
+
+(excluir a linha 79 )
+
+(Atualizar a página, que nao pode dar erro)
+
+
